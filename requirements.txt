@@ -1,0 +1,6 @@
+streamlit>=1.36
+pandas>=2.0
+# Optional — only needed for live LLM calls (offline demo works without these):
+groq>=0.11
+google-generativeai>=0.8
+python-dotenv>=1.0
